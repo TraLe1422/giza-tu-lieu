@@ -13,3 +13,7 @@
 | `anh/thuyen.jpg` | Thuyền Khufu trong Đại Bảo tàng Ai Cập | Alena Belova for Exhibo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_-_Khufu_ship.jpg) |
 | `anh/hanhlanglon.jpg` | Bên trong Hành lang Lớn | Keith Adler | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_Grand_Gallery.jpg) |
 | `anh/phongvua.jpg` | Phòng vua và quan tài đá | Andrew Currie | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_-_King%27s_Chamber.jpg) |
+
+## Hình vẽ của dự án
+
+`anh/ve_nhan_su.jpg`, `anh/ve_toan_canh.jpg`, `anh/ve_mat_cat.jpg`: hình minh họa do dự án Retro Life tự vẽ bằng mã. Chóp vàng trong hình chưa có nguồn chắc; đường hầm trong mặt cắt vẽ to hơn thật.
